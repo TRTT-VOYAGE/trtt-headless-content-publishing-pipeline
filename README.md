@@ -1,4 +1,4 @@
-# trtt-headless-content-publishing-pipeline
+# TRTT Headless Content Publishing Pipeline
 
 **TRTT Voyage · Original Project Workspace**
 
