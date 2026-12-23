@@ -1,4 +1,4 @@
-# trtt-headless-content-publishing-pipeline
+# TRTT Headless Content Publishing Pipeline
 
 ## 👑 DIAMOND KING ASSISTANT — AI COLLABORATOR
 
